@@ -1,0 +1,5 @@
+.env
+profiller.json
+ayarlar.json
+__pycache__/
+*.pyc
